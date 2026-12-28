@@ -32,8 +32,4 @@ captureUI.captureFileAsync(Windows.Media.Capture.CameraCaptureUIMode.photo)
 if (!capturedFileTemp) { throw ("no file captured"); } 
 capturedFile = capturedFileTemp;  
 //Open the HereMyAm folder, creating it if necessary 
-var local = Windows.Storage.ApplicationData.current.localFolder; 
-return local.createFolderAsync("HereMyAm", 
-Windows.Storage.CreationCollisionOption.openIfExists); 
-//Note: the results from the returned promise are fed into the 
-//completed handler given to the next then in the chain.; 
+var local = 
