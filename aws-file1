@@ -22,4 +22,18 @@ data.setBitmap(streamReference);
 
 //Add event name to the arguments object and stringify as the message 
 args["event"] = event; 
-window.parent.postMessage(JSON.stringify(args), "ms-appx://" + document.location.host); 
+window.parent.postMessage(JSON.stringify(args), "ms-appx://" + document.location.host)
+
+
+var img = photoDiv.querySelector("img"); 
+var capturedFile; 
+captureUI.captureFileAsync(Windows.Media.Capture.CameraCaptureUIMode.photo) 
+.then(function (capturedFileTemp) { 
+if (!capturedFileTemp) { throw ("no file captured"); } 
+capturedFile = capturedFileTemp;  
+//Open the HereMyAm folder, creating it if necessary 
+var local = Windows.Storage.ApplicationData.current.localFolder; 
+return local.createFolderAsync("HereMyAm", 
+Windows.Storage.CreationCollisionOption.openIfExists); 
+//Note: the results from the returned promise are fed into the 
+//completed handler given to the next then in the chain.; 
