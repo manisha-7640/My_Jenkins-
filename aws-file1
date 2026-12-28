@@ -17,4 +17,9 @@ data.properties.thumbnail = streamReference;
 //Put the image file in an array and pass it to setStorageItems 
 data.setStorageItems([lastCapture]); 
 //The setBitmap method requires a RandomAccessStream.  
-data.setBitmap(streamReference); 
+data.setBitmap(streamReference);
+
+
+//Add event name to the arguments object and stringify as the message 
+args["event"] = event; 
+window.parent.postMessage(JSON.stringify(args), "ms-appx://" + document.location.host); 
