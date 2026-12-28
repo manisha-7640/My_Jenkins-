@@ -4,4 +4,12 @@ If you take a look in Here My Am! TempState folder within its appdata, you’ll 
 taken with the camera capture UI. If you set a breakpoint in the debugger and look at capturedFile, 
 you’ll see that it has an ugly file path like C:\Users\kraigb\AppData\Local\Packages\ ProgrammingWin
 JS-CH2-HereMyAm2b_5xchamk3agtd6\TempState\picture001.png. Egads. Not the friendliest of 
-locations, and definitely not one that we’d want a typical consumer to ever see! 
+locations, and definitely not one that we’d want a typical consumer to ever see!
+
+
+
+
+
+Tip For quick access to the appdata folders for your installed apps, type %localappdata%/packages 
+into the path field of Windows Explorer or in the Run dialog (Windows+R key). Easier still, just make a 
+shortcut on your desktop, Start screen, or task bar.  
