@@ -1,0 +1,20 @@
+function provideData(e) {  
+var request = e.request; 
+var data = request.data; 
+if (!lastPosition || !lastCapture) { 
+//Nothing to share, so exit 
+return; 
+} 
+data.properties.title = "Here My Am!"; 
+data.properties.description = "At (" 
++ lastPosition.latitude + ", " + lastPosition.longitude + ")";  
+//When sharing an image, include a thumbnail  
+var streamReference =  
+Windows.Storage.Streams.RandomAccessStreamReference.createFromFile(lastCapture); 
+data.properties.thumbnail = streamReference; 
+//It's recommended to always use both setBitmap and setStorageItems for 
+// sharing a single image since the target app may only support one or the other. 
+//Put the image file in an array and pass it to setStorageItems 
+data.setStorageItems([lastCapture]); 
+//The setBitmap method requires a RandomAccessStream.  
+data.setBitmap(streamReference); 
