@@ -6,4 +6,15 @@ of operations is simply this:
 
 
 
+ 
+ 
+ 
+ 
+Capture an image from the camera capture UI, resulting in a temp file, then… 
+Create or open the HereMyAm folder in local appdata, resulting in a folder object, then… 
+Copy the captured file to that folder, resulting in a new file, then… 
+Delete the temp file, which has no results, and we’re done. 
+
+
+
 
