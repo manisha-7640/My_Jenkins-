@@ -1,0 +1,9 @@
+This might look a little complicated to you at this point, but trust me, you’ll quickly become 
+accustomed to this structure when dealing with multiple async operations. If you can look past all the 
+syntactical ceremony here and simply follow the words Async and then, you can see that the sequence 
+of operations is simply this: 
+
+
+
+
+
