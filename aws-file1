@@ -33,3 +33,7 @@ if (!capturedFileTemp) { throw ("no file captured"); }
 capturedFile = capturedFileTemp;  
 //Open the HereMyAm folder, creating it if necessary 
 var local = 
+
+
+added few data 
+statred jenkins pipeline 
